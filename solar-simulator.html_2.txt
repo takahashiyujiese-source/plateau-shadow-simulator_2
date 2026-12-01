@@ -1,3 +1,4 @@
+<!-- GitHub Pages 初回公開確認用 -->
 <!DOCTYPE html>
 <!-- saved from url=(0261)file:///C:/Users/9940344/Desktop/%E3%82%B7%E3%83%9F%E3%83%A5%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3/%E3%80%90%E7%99%BA%E3%80%91%E3%80%90%E8%87%AA%E3%80%91%E3%80%90%E8%93%84%E3%80%91%E3%82%B7%E3%83%9F%E3%83%A5%E3%83%AC%E3%83%BC%E3%82%BF%E3%83%BC260924.html -->
 <html lang="ja"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
